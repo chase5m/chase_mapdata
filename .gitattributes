@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ymap binary
+*.ybn binary
+*.ydr binary
+*.ydd binary
+*.ytd binary
+*.ytyp binary

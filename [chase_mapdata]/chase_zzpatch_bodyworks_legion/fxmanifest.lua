@@ -1,0 +1,7 @@
+fx_version 'cerulean'
+game 'gta5'
+author 'Chase Development Studios'
+description 'Chase Mapdata | Compatibility patch'
+version '1.0.0'
+this_is_a_map 'yes'
+chase_mapdata_patch '1'
